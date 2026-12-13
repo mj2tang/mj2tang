@@ -1,9 +1,8 @@
-<h1 align="center">Hi, I'm Eric Tang 👋</h1>
+<h1 align="center">Hi, I’m Eric Tang 👋</h1>
 
 <p align="center">
-  <b>AI &amp; ML Lead</b> @ Greenstone Financial Services · Sydney 🇦🇺<br/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=18&pause=1000&color=6E40C9&center=true&vCenter=true&width=520&lines=Building+LLM+agents+%F0%9F%A4%96;Deep+research+%2B+MCP+tooling;Production+ML+for+financial+services" alt="Typing SVG"/><br/>
-  Building LLM agents, research automation, and production ML for financial services.
+  <strong>AI &amp; ML Lead at Greenstone Financial Services</strong><br>
+  Sydney, Australia
 </p>
 
 <p align="center">
@@ -11,46 +10,45 @@
   <img src="https://komarev.com/ghpvc/?username=mj2tang&style=for-the-badge&color=6E40C9&label=Profile+views" alt="Profile views"/>
 </p>
 
----
+I build machine learning systems for financial services. I work on forecasting, pricing, risk and marketing mix modelling, with a research background in cyber risk.
 
-### 🧠 What I work on
+**Did that new prompt actually improve the agent?** My [guide to evaluating coding agents](https://github.com/mj2tang/coding-agent-playbook/blob/main/docs/evaluation.md) starts with 10–30 real tasks and tracks which ones pass, how often a person steps in and what each run costs.
 
-- 🤖 **Agentic AI** — multi-agent deep-research systems, tool use, MCP servers
-- 📊 **Applied ML** — marketing mix modelling, forecasting, time series
-- 🏦 **ML in finance** — risk, pricing, and putting models into production safely
-- 🔐 **Background** — research in cyber-risk quantification and vulnerability exploitability
+## Projects to explore
 
-### 🚀 Featured projects
+### [Coding Agent Playbook](https://github.com/mj2tang/coding-agent-playbook)
 
-| Project | What it is | Stack |
-|---|---|---|
-| [**deep-research**](https://github.com/mj2tang/deep-research) | Build a deep-research agent from scratch: planning, search, MCP tools, report writing | Python · LangGraph · MCP |
-| [**oz-tutor-ai**](https://github.com/mj2tang/oz-tutor-ai) | AI tutoring app | TypeScript · Next.js |
-| [**autoMMM**](https://github.com/mj2tang/autoMMM) | LLM-assisted feature selection for marketing mix models | Python · scikit-learn · GPT-4 |
-| [**CyberRisk**](https://github.com/mj2tang/CyberRisk) | Research on quantifying cyber risk | TeX · R |
+Set up Codex or Claude Code for a machine learning project. Give agents separate worktrees, compare a candidate model with a baseline and check for data leakage before promoting it.
 
-### 🛠️ Tech stack
+[Follow a model from training to monitoring →](https://github.com/mj2tang/coding-agent-playbook/blob/main/docs/ml-lifecycle.md)
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,scala,r,cpp&theme=dark" alt="Languages"/>
-  <br/>
-  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow,postgres,gcp,aws,docker,git&theme=dark" alt="Tools"/>
+### [Web Agent Playbook](https://github.com/mj2tang/web-agent-playbook)
+
+Build a Next.js and Supabase app with a team of coding agents. Agree on the API first, then work on the frontend and backend in parallel. Check database permissions, keyboard access and screenshots at three screen widths.
+
+[Walk through the design workflow →](https://github.com/mj2tang/web-agent-playbook/blob/main/docs/design-workflow.md)
+
+### [Deep Research](https://github.com/mj2tang/deep-research)
+
+Build a research agent in five Python notebooks. Start by turning a question into a brief, then use LangGraph and MCP to coordinate searches and write a report.
+
+[Start with the research question](https://github.com/mj2tang/deep-research/blob/dev/notebooks/1_scoping.ipynb) · [Open the full agent →](https://github.com/mj2tang/deep-research/blob/dev/notebooks/5_full_agent.ipynb)
+
+## Tools I use
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,ts,nextjs,react,scala,r,cpp&amp;theme=dark" alt="Python, TypeScript, Next.js, React, Scala, R and C++"><br>
+  <img src="https://skillicons.dev/icons?i=pytorch,sklearn,tensorflow,postgres,gcp,aws,docker,git&amp;theme=dark" alt="PyTorch, scikit-learn, TensorFlow, PostgreSQL, Google Cloud, AWS, Docker and Git">
 </p>
 
-### 📈 GitHub activity
+## GitHub activity
 
-<p>
-  <img height="165" src="./profile/stats.svg" alt="GitHub stats"/>
-  <img height="165" src="./profile/top-langs.svg" alt="Top languages"/>
+<p align="center">
+  <img height="165" src="./profile/stats.svg" alt="Eric’s GitHub activity over the past year">
+  <img height="165" src="./profile/top-langs.svg" alt="Most used languages across public repositories">
 </p>
-
-### 🐍 Contributions
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mj2tang/mj2tang/output/github-snake-dark.svg"/>
   <img alt="Contribution snake" src="https://raw.githubusercontent.com/mj2tang/mj2tang/output/github-snake.svg"/>
 </picture>
-
----
-
-<p align="center"><i>Currently exploring: agent evaluation, Claude Code workflows, and LLMs for analytics.</i></p>
